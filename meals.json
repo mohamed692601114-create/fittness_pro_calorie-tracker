@@ -1,0 +1,34 @@
+[
+  {
+    "name": "rice",
+    "calories": 200.0,
+    "protein": 4.0,
+    "carbs": 45.0,
+    "fat": 0.5,
+    "date": "2026-11-29"
+  },
+  {
+    "name": "rice",
+    "calories": 100.0,
+    "protein": 20.0,
+    "carbs": 20.0,
+    "fat": 20.0,
+    "date": "2026-12-06"
+  },
+  {
+    "name": "mahshy",
+    "calories": 300.0,
+    "protein": 20.0,
+    "carbs": 200.0,
+    "fat": 150.0,
+    "date": "2026-12-08"
+  },
+  {
+    "name": "meat",
+    "calories": 100.0,
+    "protein": 80.0,
+    "carbs": 20.0,
+    "fat": 10.0,
+    "date": "2026-12-08"
+  }
+]

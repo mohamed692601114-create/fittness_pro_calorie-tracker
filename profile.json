@@ -1,0 +1,9 @@
+{
+    "name": "mo",
+    "age": 18,
+    "gender": "male",
+    "weight": 86.0,
+    "height": 181.0,
+    "activity": "active",
+    "goal": "lose"
+}
