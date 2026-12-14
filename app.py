@@ -13,7 +13,7 @@ from user_profile import (
 # 1. إعدادات الصفحة
 st.set_page_config(
     page_title="Fitness Pro",
-    page_icon="💪",
+    page_icon="assets/app_icon.jpg",
     layout="wide"
 )
 
@@ -28,8 +28,12 @@ def _load_user_into_session(account):
 
 
 if "current_user" not in st.session_state:
-    st.title("💪 FITNESS PRO")
-    st.write("Sign in to your personal account or create a new one to save your fitness data.")
+    logo_col, title_col = st.columns([1, 5])
+    with logo_col:
+        st.image("assets/app_icon.jpg", width=110)
+    with title_col:
+        st.title("FITNESS PRO")
+        st.write("Sign in to your personal account or create a new one to save your fitness data.")
 
     auth_tab1, auth_tab2 = st.tabs(["Sign In", "Create Account"])
 
@@ -98,7 +102,8 @@ if "current_user" not in st.session_state:
 
 # Sidebar Navigation
 current_profile = st.session_state["profile"]
-st.sidebar.title("💪 FITNESS PRO")
+st.sidebar.image("assets/app_icon.jpg", width=90)
+st.sidebar.title("FITNESS PRO")
 st.sidebar.caption(f"Signed in as: **{current_profile['name']}** (`@{st.session_state['current_user']}`)")
 if st.sidebar.button("Sign Out"):
     for key in [
@@ -161,7 +166,11 @@ h1, h2, h3, p, label {
 if page == "Dashboard":
     profile = st.session_state["profile"]
 
-    st.title("💪 FITNESS PRO")
+    d_logo, d_title = st.columns([1, 7])
+    with d_logo:
+        st.image("assets/app_icon.jpg", width=90)
+    with d_title:
+        st.title("FITNESS PRO")
 
     if profile:
         st.subheader(f"Welcome Back, {profile['name']}!")
